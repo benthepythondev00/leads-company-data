@@ -1,0 +1,23 @@
+{
+  "name": "leads-company-data",
+  "version": "1.0.0",
+  "description": "Lead generation: Google Maps businesses, German and Swiss directories, LinkedIn companies, tech stack and MX lookups. Hosted MCP server, bring your MCPize key.",
+  "mcpServers": {
+    "leads-company-data": {
+      "httpUrl": "https://leads-company-data.mcpize.run/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MCPIZE_API_KEY}"
+      },
+      "timeout": 120000
+    }
+  },
+  "contextFileName": "GEMINI.md",
+  "settings": [
+    {
+      "name": "MCPize API key",
+      "description": "Your key for Leads & Company Data. Subscribe on MCPize (Free plan available) and copy the key from the server page.",
+      "envVar": "MCPIZE_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
